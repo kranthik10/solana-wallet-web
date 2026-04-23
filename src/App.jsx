@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { CreateWallet } from './pages/CreateWallet'
 
 
 
@@ -7,7 +8,7 @@ function App() {
 
   return (
     <>
-      <h1>Hello Wallet</h1>
+      <CreateWallet />
     </>
   )
 }
